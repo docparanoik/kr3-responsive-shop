@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Три рюкзака для маршрутов разной длины. Сравните объём, массу и устройство моделей.">
+    <title>Горные рюкзаки | Высотное бюро</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">∧</span> Высотное бюро</a>
+        <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" hidden>Меню</button>
+        <nav class="site-nav" id="site-menu" aria-label="Основное меню">
+          <a class="site-nav__link" href="index.html" aria-current="page">Главная</a>
+          <a class="site-nav__link" href="catalog.html">Каталог</a>
+          <a class="site-nav__link" href="compare.html">Сравнение</a>
+          <a class="site-nav__link" href="order.html">Заявка</a>
+          <a class="site-nav__link" href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="content" tabindex="-1">
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="kicker">Каталог горных рюкзаков</p>
+          <h1>Выше<br>по тропе<span>.</span></h1>
+          <p>От короткого выхода до длинного перехода. Подберите рюкзак под свой маршрут.</p>
+          <a class="button" href="catalog.html">Смотреть каталог</a>
+          <a class="hero__anchor" href="#advantages">Как выбрать</a>
+        </div>
+        <img class="hero__art" src="images/ridge.webp"
+          srcset="images/ridge-480.webp 480w, images/ridge-800.webp 800w, images/ridge.webp 1200w"
+          sizes="(min-width: 1334px) 655px, (min-width: 768px) 50vw, 93vw"
+          width="1200" height="760" alt="Графический пейзаж со снежными хребтами и восходящим солнцем">
+      </section>
+      <section id="popular">
+        <div class="section-head">
+          <h2>Популярные модели</h2>
+          <a href="compare.html">Сравнить рюкзаки</a>
+        </div>
+        <div class="cards">
+          <article class="product-card" id="saddle">
+            <img class="product-card__image" src="images/saddle.webp"
+                srcset="images/saddle-320.webp 320w, images/saddle.webp 600w"
+                sizes="(min-width: 1334px) 395px, (min-width: 1024px) 30vw, (min-width: 600px) 45vw, 93vw" width="600" height="433" alt="Рюкзак «Седло» с передним карманом" loading="lazy">
+            <div class="product-card__body">
+              <span class="product-card__badge">Однодневные</span>
+              <h3 class="product-card__title">Седло <small>24 л</small></h3>
+              <p>Компактный рюкзак с передним карманом для карты и мелочей.</p>
+              <div class="product-card__foot">
+                <b>7 900 ₽</b>
+                <a href="product.html" aria-label="Подробнее о модели Седло">Подробнее</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="traverse">
+            <img class="product-card__image" src="images/traverse.webp"
+                srcset="images/traverse-320.webp 320w, images/traverse.webp 600w"
+                sizes="(min-width: 1334px) 395px, (min-width: 1024px) 30vw, (min-width: 600px) 45vw, 93vw" width="600" height="433" alt="Рюкзак «Траверс» с внешней шнуровкой" loading="lazy">
+            <div class="product-card__body">
+              <span class="product-card__badge">Штурмовые</span>
+              <h3 class="product-card__title">Траверс <small>38 л</small></h3>
+              <p>Узкий корпус и внешняя шнуровка для дополнительного слоя одежды.</p>
+              <div class="product-card__foot">
+                <b>11 900 ₽</b>
+                <a href="traverse.html" aria-label="Подробнее о модели Траверс">Подробнее</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="moraine">
+            <img class="product-card__image" src="images/moraine.webp"
+                srcset="images/moraine-320.webp 320w, images/moraine.webp 600w"
+                sizes="(min-width: 1334px) 395px, (min-width: 1024px) 30vw, (min-width: 600px) 45vw, 93vw" width="600" height="433" alt="Рюкзак «Морена» с фронтальной молнией" loading="lazy">
+            <div class="product-card__body">
+              <span class="product-card__badge">Походные</span>
+              <h3 class="product-card__title">Морена <small>55 л</small></h3>
+              <p>Объёмное отделение с фронтальной молнией для многодневных выходов.</p>
+              <div class="product-card__foot">
+                <b>15 900 ₽</b>
+                <a href="moraine.html" aria-label="Подробнее о модели Морена">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="advantages">
+        <h2>Как выбрать рюкзак</h2>
+        <div class="notes">
+          <article>
+            <h3>Начните с объёма</h3>
+            <p>Разложите вещи на выход и оцените место для одежды, воды и еды.</p>
+          </article>
+          <article>
+            <h3>Проверьте доступ</h3>
+            <p>Карман под клапаном удобен для мелочей. Фронтальная молния открывает доступ к вещам в глубине.</p>
+          </article>
+          <article>
+            <h3>Сопоставьте вес</h3>
+            <p>В таблице сравнения указан собственный вес каждой модели без снаряжения.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <b>Высотное бюро</b>
+        <span>Учебный каталог снаряжения</span>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

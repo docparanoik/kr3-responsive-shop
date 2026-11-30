@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Демонстрационная форма заявки на выбранную модель рюкзака.">
+    <title>Заявка | Высотное бюро</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">∧</span> Высотное бюро</a>
+        <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" hidden>Меню</button>
+        <nav class="site-nav" id="site-menu" aria-label="Основное меню">
+          <a class="site-nav__link" href="index.html">Главная</a>
+          <a class="site-nav__link" href="catalog.html">Каталог</a>
+          <a class="site-nav__link" href="compare.html">Сравнение</a>
+          <a class="site-nav__link" href="order.html" aria-current="page">Заявка</a>
+          <a class="site-nav__link" href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="content" tabindex="-1">
+      <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / Заявка</nav>
+      <h1>Заявка на рюкзак</h1>
+      <div class="order-layout">
+        <aside class="note">
+          <h2>Учебная форма</h2>
+          <p>Используйте вымышленные контакты. После проверки полей появится подтверждение. Данные остаются в браузере.</p>
+        </aside>
+        <form class="order-form" id="order" data-dialog="confirmation" method="dialog">
+          <div class="form-field form-field--wide">
+            <label for="model">Модель</label>
+            <select name="model" id="model" required><option value="">Выберите рюкзак</option><option value="saddle">Седло · 24 л</option><option value="traverse">Траверс · 38 л</option><option value="moraine">Морена · 55 л</option></select>
+          </div>
+          <div class="form-field">
+            <label for="person">Имя</label>
+            <input id="person" name="person" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Электронная почта</label>
+            <input type="email" name="email" id="email" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="phone">Телефон</label>
+            <input type="tel" name="phone" id="phone" autocomplete="tel" required>
+          </div>
+          <div class="form-field form-field--wide">
+            <label for="comment">Комментарий (по желанию)</label>
+            <textarea name="comment" id="comment" rows="3"></textarea>
+          </div>
+          <label class="order-form__agree" for="agree"><input type="checkbox" id="agree" name="agree" required> <span>Согласен на обработку данных в учебной форме</span></label>
+          <button class="button" type="submit">Отправить заявку</button>
+        </form>
+      </div>
+      <dialog id="confirmation" aria-labelledby="dialog-title">
+        <h2 id="dialog-title">Поля проверены</h2>
+        <p>Заявка заполнена корректно.</p>
+        <form method="dialog">
+          <button class="button" autofocus>Закрыть</button>
+        </form>
+      </dialog>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <b>Высотное бюро</b>
+        <span>Учебный каталог снаряжения</span>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

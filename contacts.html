@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Как задать вопрос о модели в учебном каталоге.">
+    <title>Контакты | Высотное бюро</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">∧</span> Высотное бюро</a>
+        <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" hidden>Меню</button>
+        <nav class="site-nav" id="site-menu" aria-label="Основное меню">
+          <a class="site-nav__link" href="index.html">Главная</a>
+          <a class="site-nav__link" href="catalog.html">Каталог</a>
+          <a class="site-nav__link" href="compare.html">Сравнение</a>
+          <a class="site-nav__link" href="order.html">Заявка</a>
+          <a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="content" tabindex="-1">
+      <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / Контакты</nav>
+      <h1>Контакты</h1>
+      <div class="order-layout">
+        <section class="note">
+          <h2>Отдел снаряжения</h2>
+          <p>Москва · учебная мастерская</p>
+          <p>Электронная почта для примера<br><b>bureau@example.org</b></p>
+          <a href="order.html">Заявка на рюкзак</a>
+        </section>
+        <section>
+          <h2>Обратная связь</h2>
+          <p id="feedback-note">Учебная форма. Используйте вымышленные контакты.</p>
+          <form class="order-form" data-dialog="feedback-dialog" method="dialog" aria-describedby="feedback-note">
+            <div class="form-field">
+              <label for="feedback-name">Имя</label>
+              <input id="feedback-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="feedback-email">Электронная почта</label>
+              <input type="email" id="feedback-email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-field form-field--wide">
+              <label for="message">Сообщение</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button class="button" type="submit">Проверить сообщение</button>
+          </form>
+        </section>
+      </div>
+      <dialog id="feedback-dialog" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Поля проверены</h2>
+        <p>Сообщение заполнено корректно.</p>
+        <form method="dialog">
+          <button class="button" autofocus>Закрыть</button>
+        </form>
+      </dialog>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <b>Высотное бюро</b>
+        <span>Учебный каталог снаряжения</span>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

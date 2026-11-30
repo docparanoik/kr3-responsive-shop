@@ -1,0 +1,200 @@
+/* Телефон */
+h1 {
+  overflow-wrap: anywhere;
+}
+
+.site-header__inner {
+  gap: .75rem;
+}
+
+.menu-toggle {
+  min-height: 44px;
+  padding: .4rem .75rem;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-nav {
+  flex: 0 0 100%;
+  gap: .25rem 1rem;
+}
+
+.site-nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.hero, .cards, .notes, .catalog, .detail, .order-layout {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.hero {
+  align-items: stretch;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 11vw, 5rem);
+}
+
+.hero__art {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.product-card__image {
+  aspect-ratio: 600 / 433;
+  object-fit: cover;
+}
+
+.detail__image {
+  max-width: 100%;
+  height: auto;
+}
+
+.specs-table {
+  margin-bottom: 1rem;
+}
+
+.specs-table th, .specs-table td {
+  padding-inline: clamp(.6rem, 3vw, 1rem);
+  vertical-align: top;
+}
+
+.comparison-table {
+  display: none;
+}
+
+.comparison-cards {
+  display: grid;
+  gap: .85rem;
+  margin-bottom: 1.25rem;
+}
+
+.comparison-cards h2 {
+  margin: 0;
+}
+
+.comparison-card {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.comparison-card dl {
+  margin: 0;
+}
+
+.comparison-card dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: .65rem;
+  padding-block: .4rem;
+  border-top: 1px solid var(--line);
+}
+
+.comparison-card dt {
+  font-weight: bold;
+}
+
+.comparison-card dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.order-form .button {
+  justify-self: stretch;
+}
+
+/* Карточки в две колонки */
+@media (min-width: 600px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Планшет */
+@media (min-width: 768px) {
+  .site-nav {
+    flex: 0 1 auto;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  }
+
+  .hero h1 {
+    font-size: clamp(3.75rem, 7.5vw, 7.3rem);
+  }
+
+  .hero__art {
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+
+  .notes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .detail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  .order-layout {
+    grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr);
+  }
+
+  .order-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-field--wide, .order-form__agree, .order-form .button {
+    grid-column: 1 / -1;
+  }
+
+  .order-form .button {
+    justify-self: start;
+  }
+
+  .comparison-table {
+    display: block;
+    margin-bottom: 1.25rem;
+  }
+
+  .comparison-cards {
+    display: none;
+  }
+}
+
+/* Каталог с боковым фильтром */
+@media (min-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .catalog {
+    grid-template-columns: 14rem minmax(0, 1fr);
+  }
+
+  .filter {
+    position: sticky;
+    top: 1rem;
+  }
+
+  .cards--catalog {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .cards--catalog {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
